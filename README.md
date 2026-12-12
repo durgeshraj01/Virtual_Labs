@@ -1,4 +1,4 @@
-# Interactive Physics Simulations Platform
+# Interactive Virtual Simulations Platform
 
 A comprehensive educational platform for managing and conducting interactive physics simulations with role-based access control, advanced analytics, and detailed reporting capabilities.
 
